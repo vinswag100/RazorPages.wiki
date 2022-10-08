@@ -1,4 +1,4 @@
-Welcome to the RazorPages wiki!
+# CO550 Web Applications by Vincent Ogieva 
 
 * [Logbook 1]()
 * [Logbook 2]()
