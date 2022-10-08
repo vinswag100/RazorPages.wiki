@@ -8,21 +8,26 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+[Answer 1: Git is used for management for coding.]
+[Answer 2: This term means to upload any recent changes that was made from your local reposistory to githup.]
+[Answer 3: To copy an exisitng repository into a new location.]
+[Answer 4: Branching is taking proof of your changes.]
+[Answer 5: Pull request is granting permission from your local repository to update changes that you requested.]
+[Answer 6: An issue lets you track down your work from githup.]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[INSERT ANSWER HERE]
+[Minification is the process of loading your website several times faster and this can be extremly useful beacause it improves site speed by minimizing how many characters your website has.]
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-[INSERT ANSWER HERE]
+[The bootstrap grid has 12 columns available per row]
 
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+[It would be advantageous because the users will have a better and productive experience if they use their own identities.]
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -32,7 +37,7 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+[The question mark means the code is invalid]
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
