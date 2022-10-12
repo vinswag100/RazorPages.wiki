@@ -24,9 +24,9 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+[Client-side code runs through the client end and server-side code runs ]
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-[INSERT ANSWER HERE]
+[They store information about people and clients]
