@@ -9,7 +9,7 @@ is entered.
 
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
 
-*[]*
+*![Image 1](https://github.com/vinswag100/RazorPages/blob/master/wwwroot/Images/email1.png)*
 
 
 ## Task 2 (4 marks)
