@@ -17,8 +17,7 @@ Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
 [
-<img width="960" alt="Screenshot 2022-10-26 151436" src="https://user-images.githubusercontent.com/91390530/198050612-792907fd-8fa6-4415-8eaa-6f0d6e731055.png">
-]
+<img width="960" alt="Screenshot 2022-10-26 151436" src="https://user-images.githubusercontent.com/91390530/198050612-792907fd-8fa6-4415-8eaa-6f0d6e731055.png">]
 
  
 ## Task 2 MVC Movies (8 Marks)
