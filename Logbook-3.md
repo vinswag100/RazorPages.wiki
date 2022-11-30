@@ -15,7 +15,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[INSERT A LINK TO YOUR GITHUB CODE HERE] (
 [
 <img width="960" alt="Screenshot 2022-10-26 151436" src="https://user-images.githubusercontent.com/91390530/198050612-792907fd-8fa6-4415-8eaa-6f0d6e731055.png">]
 
@@ -35,7 +35,7 @@ Provide suitable evidence in the form of screenshots that you have:
 Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME] ("C:\Users\vince\Downloads\Ss movie.png")
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
