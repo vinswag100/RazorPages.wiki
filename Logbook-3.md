@@ -35,7 +35,7 @@ Provide suitable evidence in the form of screenshots that you have:
 Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME] ("C:\Users\vince\Downloads\ss movie names.png")
+["C:\Users\vince\Downloads\ss movie names.png"] 
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
