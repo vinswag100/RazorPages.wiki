@@ -56,7 +56,9 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/vinswag100/ContosoUniversity)
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME](
+<img width="960" alt="image" src="https://user-images.githubusercontent.com/91390530/205146812-e66ff19d-658f-4241-b6d3-f0022aeff475.png">
+
 
 ## Task 4 MVC Contoso (10 marks)
 
