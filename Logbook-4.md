@@ -3,7 +3,7 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+[Its a code generation framework ands its useful because it allows you to pre install code generators for MVC and Web API projects]
 
 ## Task 2 (8 marks) – Showing Related Data
 
@@ -18,7 +18,7 @@ their enrolled course details on the one page/view
 ## Question 3 (4 marks) Overposting
 
 Explain what over posting is and how to protect against it.
-
+[ It is an attack used on websites and you can use something called the bind attack to protect your website against it?]
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
