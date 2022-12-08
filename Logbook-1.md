@@ -46,4 +46,7 @@ Explain why it would not be advantageous to build your own user registration and
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
 
-[INSERT ANSWERS HERE]
+[1.Model is the backend that holds all data logic, views is the GUI of a system interface, and Controllers is the brains behind the whole operation that manages how data is displayed.
+2.Razor syntax is a markup syntax for embedding.
+3.The MVVM design pattern is where the presentation and model share the same layer
+4.Dependancy Injection supplies a resource that a given piece of code requires]
